@@ -13,7 +13,7 @@ AI tools work directly on your sites:
 - **[brightsite-mcp](https://github.com/BrightSiteHQ/brightsite-mcp)** — MCP server
   that connects AI assistants like Claude to manage your BrightSite websites: pages,
   blog posts, forms, media, and analytics.
-- **[skills](https://github.com/BrightSiteHQ/skills)** — Workflows your AI assistant
+- **[brightsite-skills](https://github.com/BrightSiteHQ/brightsite-skills)** — Workflows your AI assistant
   can run against the BrightSite MCP: WordPress migrations, programmatic SEO, SEO
   audits, redirect imports, and handoff QA.
 
@@ -21,4 +21,4 @@ AI tools work directly on your sites:
 
 1. Create a site at [onbrightsite.com](https://onbrightsite.com)
 2. Connect the [MCP server](https://github.com/BrightSiteHQ/brightsite-mcp) to Claude
-3. Point it at a [skill](https://github.com/BrightSiteHQ/skills) and let it run
+3. Point it at a [skill](https://github.com/BrightSiteHQ/brightsite-skills) and let it run
